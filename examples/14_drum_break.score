@@ -1,0 +1,17 @@
+# A short drum break with open hats and claps.
+
+title ex13_break
+tempo 102
+tpq 480
+
+track kick 9 0 118
+default s
+BD r r BD r r BD r r BD r r BD r BD r
+
+track snare 9 0 112
+default s
+r r SN r r CLAP r r r r SN r CLAP r SN r
+
+track hats 9 0 76
+default s
+HH HH OH HH HH HH OH HH HH HH OH HH HH OH HH HH

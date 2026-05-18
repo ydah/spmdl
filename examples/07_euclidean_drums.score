@@ -1,0 +1,17 @@
+# Compact Euclidean percussion.
+
+title ex06_euclid
+tempo 132
+tpq 480
+
+track kick 9 0 116
+euclid BD 5 16 s 0
+
+track snare 9 0 104
+euclid SN 3 16 s 5
+
+track hat 9 0 72
+euclid HH 11 16 s 0
+
+track ride 9 0 68
+euclid RIDE 7 16 s 2

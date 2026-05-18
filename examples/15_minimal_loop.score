@@ -1,0 +1,16 @@
+# Minimal three-track loop.
+
+title ex14_min
+tempo 110
+tpq 480
+
+track pulse 0 6 84
+default q
+C4 r C4 r G3 r G3 r
+
+track sub 1 38 96
+default h
+C2 G1 A1 F1
+
+track kick 9 0 110
+euclid BD 4 16 s 0

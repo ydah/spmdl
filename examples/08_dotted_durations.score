@@ -1,0 +1,11 @@
+# Dotted values: q., e., h.
+
+title ex07_dotted
+tempo 104
+tpq 480
+
+track melody 0 73 94
+default e
+C4:q. E4:e G4:q. E4:e
+D4:q. F4:e A4:q. F4:e
+G4:h. r:q C5:q

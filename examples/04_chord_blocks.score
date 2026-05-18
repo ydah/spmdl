@@ -1,0 +1,10 @@
+# Chord blocks use + between notes.
+
+title ex03_chords
+tempo 88
+tpq 480
+
+track keys 0 4 88
+default h
+C4+E4+G4 F3+A3+C4 G3+B3+D4 E3+G3+C4
+F3+A3+C4 C4+E4+G4 G3+B3+D4 C4+E4+G4

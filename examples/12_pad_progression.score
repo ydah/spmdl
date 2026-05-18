@@ -1,0 +1,14 @@
+# Sustained pad progression.
+
+title ex11_pad
+tempo 76
+tpq 480
+
+track pad 0 89 72
+default w
+C3+E3+G3+A3 F3+A3+C4+E4
+G3+B3+D4+F4 C3+E3+G3+C4
+
+track bell 1 14 76
+default h
+E5 r F5 r D5 r C5 r

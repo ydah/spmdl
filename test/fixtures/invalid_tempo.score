@@ -1,0 +1,6 @@
+title invalid_tempo
+tempo 3
+tpq 480
+
+track lead 0 0 96
+C4:q

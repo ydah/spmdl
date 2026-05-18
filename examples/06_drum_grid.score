@@ -1,0 +1,17 @@
+# Drum aliases on channel 9.
+
+title ex05_drums
+tempo 118
+tpq 480
+
+track kick 9 0 112
+default s
+BD r r r BD r r r BD r r r BD r r r
+
+track snare 9 0 108
+default s
+r r r r SN r r r r r r r SN r r r
+
+track hat 9 0 70
+default s
+HH HH HH HH HH HH HH HH HH HH HH HH HH HH HH HH

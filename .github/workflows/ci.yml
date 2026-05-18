@@ -1,0 +1,45 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  ruby:
+    name: Ruby checks
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out spmdl
+        uses: actions/checkout@v6
+      - name: Set up Ruby
+        uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.3"
+      - name: Show Ruby version
+        run: ruby --version
+      - name: Run Ruby-only checks
+        run: make ci
+  spinel:
+    name: Spinel build checks
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out spmdl
+        uses: actions/checkout@v6
+        with:
+          path: spmdl
+      - name: Check out Spinel
+        uses: actions/checkout@v6
+        with:
+          repository: matz/spinel
+          path: spinel
+      - name: Set up Ruby
+        uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.3"
+      - name: Prepare Spinel parser
+        working-directory: spinel
+        run: make deps parse
+      - name: Run Spinel build checks
+        working-directory: spmdl
+        run: make check SPINEL=../spinel/spinel

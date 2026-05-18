@@ -1,0 +1,19 @@
+# Different phrase lengths create a shifting loop.
+
+title ex12_poly
+tempo 130
+tpq 480
+
+track five 0 81 92
+default e
+C4 E4 G4 A4 G4
+C4 E4 G4 A4 G4
+C4 E4 G4 A4 G4
+
+track seven 1 38 86
+default e
+C3 r G3 r A3 r G3
+C3 r G3 r A3 r G3
+
+track pulse 9 0 70
+euclid HH 8 16 s 0

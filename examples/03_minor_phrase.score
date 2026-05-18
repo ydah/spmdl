@@ -1,0 +1,11 @@
+# Natural minor phrase with rests and accidentals.
+
+title ex02_minor
+tempo 96
+tpq 480
+
+track lead 0 80 96
+default e
+A3 C4 D4 E4 r G4 F4 E4
+D4 C4 A3 r C4 D4 E4 G4
+A4:q r:e G4:e F4:q E4:q

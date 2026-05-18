@@ -1,0 +1,12 @@
+# Broken chords across one track.
+
+title ex10_arp
+tempo 140
+tpq 480
+
+track arp 0 12 82
+default s
+C4 E4 G4 C5 G4 E4 C4 E4
+F3 A3 C4 F4 C4 A3 F3 A3
+G3 B3 D4 G4 D4 B3 G3 B3
+C4 E4 G4 C5 E5 C5 G4 E4

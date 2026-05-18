@@ -1,0 +1,22 @@
+# Local/editor files
+.DS_Store
+.serena/
+.ruby-lsp/
+*.swp
+*.swo
+*~
+
+# Build outputs
+/spmdl
+/spmdl.c
+/spmdl.dSYM/
+/build/
+/dist/
+/out/
+
+# Generated MIDI files
+*.mid
+
+# Temporary logs and scratch output
+*.log
+/tmp/

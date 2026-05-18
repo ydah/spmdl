@@ -1,0 +1,11 @@
+title spmdl
+tempo    132
+tpq	480
+
+track  lead    0    81    92
+default   e
+C4   E4    G4
+C4+E4+G4:h
+
+track kick 9 0 112
+euclid   BD   4   16   s   0

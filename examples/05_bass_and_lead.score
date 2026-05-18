@@ -1,0 +1,15 @@
+# Separate bass and lead tracks.
+
+title ex04_duo
+tempo 124
+tpq 480
+
+track bass 1 33 94
+default q
+C2 C2 G1 G1 A1 A1 F1 F1
+C2:e r:e C2:e r:e G1:e r:e G1:e r:e
+
+track lead 0 81 98
+default e
+E4 G4 C5 G4 E4 G4 D5 G4
+F4 A4 C5 A4 E4 G4 C5 G4

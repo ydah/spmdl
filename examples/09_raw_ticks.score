@@ -1,0 +1,10 @@
+# Numeric durations are raw MIDI ticks.
+
+title ex08_ticks
+tempo 120
+tpq 480
+
+track ticks 0 11 92
+default 120
+C4 D4 E4 F4 G4 A4 B4 C5
+C5:240 B4:120 A4:360 G4:120 F4:240 E4:240 D4:480
