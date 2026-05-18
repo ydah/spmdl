@@ -39,7 +39,9 @@ jobs:
           ruby-version: "3.3"
       - name: Prepare Spinel parser
         working-directory: spinel
-        run: make deps parse
+        run: |
+          make deps
+          make parse
       - name: Run Spinel build checks
         working-directory: spmdl
         run: make check SPINEL=../spinel/spinel
