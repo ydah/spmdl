@@ -44,11 +44,11 @@ jobs:
         uses: ruby/setup-ruby@d04e0ade5751d863a3a446549819cebffb0a6973 # v1.349.0
         with:
           ruby-version: "3.3"
-      - name: Prepare Spinel parser
+      - name: Build Spinel
         working-directory: spinel
         run: |
           make deps
-          make parse
+          make all
       - name: Run Spinel build checks
         working-directory: spmdl
         run: make check SPINEL=../spinel/spinel
